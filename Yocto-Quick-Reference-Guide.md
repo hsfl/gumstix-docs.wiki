@@ -1,3 +1,5 @@
+(the original file for this page is on this [google doc](https://docs.google.com/document/d/1TbABqi4KHAE674gUkDSgM7bA1ZVFMc1fjFgu1kjtkyY/edit?usp=sharing))
+
 # Overview
 The Duovero on the Aerocore uses the Yocto system. The gumstix packages for the Yocto project can be found in https://packages.gumstix.com/
 
